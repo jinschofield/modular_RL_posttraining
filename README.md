@@ -1,4 +1,4 @@
-# MONOSET: Modular Geometric Control in RL Post-Training
+# Modular Geometric Control in RL Post-Training
 
 **Research Question:** How does RL post-training alter a model's internal geometry to improve task competence?
 
